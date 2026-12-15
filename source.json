@@ -10,6 +10,14 @@
       "localizedDescription": "Профили WireGuard и OpenVPN для импорта, аккаунт WorldWay и прямые прокси мессенджеров. Без встроенного VPN.",
       "versions": [
         {
+          "version": "0.3.0",
+          "date": "2026-12-15T16:17:11Z",
+          "size": 131476,
+          "localizedDescription": "Тестовая сборка для iOS 16+. Вход и регистрация, экспорт профилей, прямые прокси, подписка, счета и история платежей. Встроенного VPN нет. На устройстве ещё не проверена.",
+          "downloadURL": "https://github.com/murtmarsel/WorldWay-iOS/releases/download/v0.3.0/WorldWay.ipa",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-12-15T16:15:01Z",
           "size": 103291,
