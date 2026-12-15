@@ -7,8 +7,16 @@
       "bundleIdentifier": "ru.acestar.worldway",
       "developerName": "murtmarsel",
       "iconURL": "https://raw.githubusercontent.com/murtmarsel/WorldWay-iOS/main/icon.png",
-      "localizedDescription": "Профили WireGuard и OpenVPN для импорта, аккаунт WorldWay и прямые прокси мессенджеров. Без встроенного VPN.",
+      "localizedDescription": "Профили WireGuard и OpenVPN для импорта, аккаунт WorldWay и прямые и управляемые прокси мессенджеров, запуск VPN через Команды. Без встроенного VPN.",
       "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-15T18:24:44Z",
+          "size": 1940060,
+          "localizedDescription": "Новая главная панель, иконки Android, импорт профилей, запуск внешнего VPN через «Команды», управляемые прокси и расширение админки. Исправлен срок проверки прокси. Локальный прокси работает экспериментально, iOS может приостановить его в фоне. Встроенного туннеля нет. Инструкция в README. На iPhone ещё не проверено.",
+          "downloadURL": "https://github.com/murtmarsel/WorldWay-iOS/releases/download/v0.4.0/WorldWay.ipa",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-15T16:17:11Z",
