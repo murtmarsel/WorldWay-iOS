@@ -23,6 +23,7 @@ latest = dict(version=version, date=release["published_at"], size=asset["size"],
               minOSVersion=info["MinimumOSVersion"])
 icon = "https://raw.githubusercontent.com/murtmarsel/WorldWay-iOS/main/icon.png"
 app = dict(name="WorldWay", bundleIdentifier=bundle, developerName="murtmarsel", iconURL=icon,
-           localizedDescription="Профили WireGuard и OpenVPN для импорта, аккаунт WorldWay и прямые прокси мессенджеров. Без встроенного VPN.",
+           localizedDescription="Профили WireGuard и OpenVPN для импорта, аккаунт WorldWay и прямые и управляемые прокси мессенджеров, запуск VPN через Команды. Без встроенного VPN.",
            versions=[latest] + [v for v in old if v["version"] != version], appPermissions={"entitlements":[],"privacy":{}})
 path.write_text(json.dumps(dict(name="WorldWay", iconURL=icon, apps=[app], news=[]), ensure_ascii=False, indent=2)+"\n")
+
