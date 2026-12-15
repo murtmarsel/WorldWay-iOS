@@ -1,0 +1,28 @@
+{
+  "name": "WorldWay",
+  "iconURL": "https://raw.githubusercontent.com/murtmarsel/WorldWay-iOS/main/icon.png",
+  "apps": [
+    {
+      "name": "WorldWay",
+      "bundleIdentifier": "ru.acestar.worldway",
+      "developerName": "murtmarsel",
+      "iconURL": "https://raw.githubusercontent.com/murtmarsel/WorldWay-iOS/main/icon.png",
+      "localizedDescription": "Профили WireGuard и OpenVPN для импорта, аккаунт WorldWay и прямые прокси мессенджеров. Без встроенного VPN.",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-15T16:08:44Z",
+          "size": 71357,
+          "localizedDescription": "Тестовая сборка для iOS 16+. Для проверки установки и обновления. Известная ошибка обработки HTTP 209 мешает загрузке профилей. Встроенного VPN нет. На устройстве ещё не проверена.",
+          "downloadURL": "https://github.com/murtmarsel/WorldWay-iOS/releases/download/v0.1.0/WorldWay.ipa",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
